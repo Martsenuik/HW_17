@@ -1,0 +1,9 @@
+.load-more {
+    background-color: rgb(38, 108, 183);
+    color: white;
+    border: none;
+    padding: 10px 600px;
+    cursor: pointer;
+    font-size: 16px;
+    border-radius: 5px; 
+}
